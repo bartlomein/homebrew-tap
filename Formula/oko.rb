@@ -5,23 +5,23 @@ class Oko < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bartlomein/oko/releases/download/v0.9.1/oko-v0.9.1-aarch64-apple-darwin.tar.gz"
-      sha256 "204965d8d7668796b65c2047ec7d4dd9e4f8e2bbc29c33f47c2dbee262dedf17"
+      url "https://github.com/bartlomein/oko/releases/download/v1.0.0/oko-v1.0.0-aarch64-apple-darwin.tar.gz"
+      sha256 "f75de1b64e1545b456dcefc23c7fd6bf175e1a34cf19b89f00731194b70f0591"
     end
     on_intel do
-      url "https://github.com/bartlomein/oko/releases/download/v0.9.1/oko-v0.9.1-x86_64-apple-darwin.tar.gz"
-      sha256 "c342c8ab4dc1dd3218673eb9e690fd4dc392bfd92999c6720c6b88792b665744"
+      url "https://github.com/bartlomein/oko/releases/download/v1.0.0/oko-v1.0.0-x86_64-apple-darwin.tar.gz"
+      sha256 "4b86c3c1c19fae7466d5a82967b1388e7ebdfceb5a769c11e91cea49c523afd2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bartlomein/oko/releases/download/v0.9.1/oko-v0.9.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "01fce637b661855f02ae1ff249e7a80c0edc005563d172d3880536d376704c10"
+      url "https://github.com/bartlomein/oko/releases/download/v1.0.0/oko-v1.0.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "aaa7519fba42fdb3bdf03da07cc7c9833ae30efd1dd18fb05131fcff8dac7dec"
     end
     on_intel do
-      url "https://github.com/bartlomein/oko/releases/download/v0.9.1/oko-v0.9.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1809f8df383828ef68d8143a2dba1f23370eb157d8a24cc0f7e80dce6a7ce4a7"
+      url "https://github.com/bartlomein/oko/releases/download/v1.0.0/oko-v1.0.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "86699b8bc8c5279d9e1402954adcd1caf219ac455c0caf7d226aaaa54d2e934e"
     end
   end
 
@@ -37,7 +37,7 @@ class Oko < Formula
   def caveats
     <<~EOS
       Connect Oko to a project's coding tools from inside that project:
-        oko setup --client claude      # or codex, cursor, opencode, pi, all
+        oko setup --client opencode    # or claude, codex, cursor, pi, all
       Setup keeps its own copy for the projects it connects. After
       `brew upgrade oko`, run `oko upgrade` to refresh those projects.
     EOS

@@ -10,7 +10,7 @@ brew install bartlomein/tap/oko
 Then, inside a project:
 
 ```sh
-oko setup --client claude      # or codex, cursor, opencode, pi, all
+oko setup --client opencode    # or claude, codex, cursor, pi, all
 ```
 
 Upgrade with `brew upgrade oko`, then run `oko upgrade` to refresh the
