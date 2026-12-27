@@ -5,23 +5,23 @@ class Oko < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bartlomein/oko/releases/download/v1.0.3/oko-v1.0.3-aarch64-apple-darwin.tar.gz"
-      sha256 "cf8eb3bab81373d05da6b9adbc3d4123d10f19a3a96672c06a71c389927168fe"
+      url "https://github.com/bartlomein/oko/releases/download/v1.0.4/oko-v1.0.4-aarch64-apple-darwin.tar.gz"
+      sha256 "d8ed57572f139d657bb9ac1979b8e8edab79870c4aeb11e5c78d92223ab73387"
     end
     on_intel do
-      url "https://github.com/bartlomein/oko/releases/download/v1.0.3/oko-v1.0.3-x86_64-apple-darwin.tar.gz"
-      sha256 "60462faabaf31e29dd2d08b04405a1403edfd3e08a0942bc268edc658934b43c"
+      url "https://github.com/bartlomein/oko/releases/download/v1.0.4/oko-v1.0.4-x86_64-apple-darwin.tar.gz"
+      sha256 "0f2dac7632ca525c8d666065945782670539274068b868459a2d8af7acd15c72"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bartlomein/oko/releases/download/v1.0.3/oko-v1.0.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "67d88d327cbdd937fc43ffaa8332dcf35dc871f5d5efda629e963392c437d955"
+      url "https://github.com/bartlomein/oko/releases/download/v1.0.4/oko-v1.0.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1abf79574c7c3845fb88f50a0b041f268632ea1baa4dc608918dadb72870cb4a"
     end
     on_intel do
-      url "https://github.com/bartlomein/oko/releases/download/v1.0.3/oko-v1.0.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d4724dd257193e00739856a8a5a4c6d6df39b47ddcb34124b755d100549bad24"
+      url "https://github.com/bartlomein/oko/releases/download/v1.0.4/oko-v1.0.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2b32492c5f00318257b3d9bdcef36a9c78c5eaa77ed67112f8980d225eb06aa6"
     end
   end
 
